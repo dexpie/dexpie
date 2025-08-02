@@ -52,7 +52,6 @@ Web eksperimental untuk showcase komponen HTML/CSS/JS.
 ## 💬 Hubungi Saya
 
 - GitHub: [@dexpie](https://github.com/dexpie)  
-- *(Tambahkan media sosial lain jika ada)*
 
 ---
 
