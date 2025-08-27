@@ -57,4 +57,4 @@ Web eksperimental untuk showcase komponen HTML/CSS/JS.
 
 > “Code is like humor. When you have to explain it, it’s bad.” – Cory House
 
-Terima kasih sudah mampir ke profil saya! Jangan lupa ⭐ proyek yang kamu suka dan mari berkolaborasi. 🙌
+Terima kasih sudah mampir ke profil saya! Jangan lupa ⭐ proyek yang kamu suka dan mari berkolaborasi. 🙌 LESGOO
